@@ -4,7 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = "dharani182/jappan"
         DOCKER_TAG = "${BUILD_NUMBER}"
-        DEPLOY_SERVER = "13.205.4.125"
+        DEPLOY_SERVER = "13.207.204.179"
     }
 
     stages {
