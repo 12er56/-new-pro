@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "dharani182/jappan"
+        DOCKER_IMAGE = "dharani182/jappan56"
         DOCKER_TAG = "${BUILD_NUMBER}"
         DEPLOY_SERVER = "13.207.204.179"
     }
